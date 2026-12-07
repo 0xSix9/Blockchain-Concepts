@@ -110,6 +110,10 @@ Let's walk through this path once more, this time focusing specifically on the t
 6. The result (success or revert) gets recorded in the state.
 7. The block gets finalized, and the transaction becomes irreversible.
 
+## Related Concept
+
+- [Atomic Transactions and Transaction Atomicity](./01-atomic-transactions/README.md) — how Ethereum applies or rolls back the state changes made during transaction execution.
+
 ## When Does a Transaction Fail?
 
 There are two main failure scenarios worth distinguishing clearly right from the start:
