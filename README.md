@@ -25,6 +25,7 @@ The numbered folders inside each section show a recommended learning order. Star
 - [02 · Ethereum Accounts](03-ethereum-execution/02-accounts/README.md)
   - [Multisig Contracts: Owners, Thresholds, Signatures, and Security](03-ethereum-execution/02-accounts/01-multisig-contracts/README.md)
 - [03 · Transactions](03-ethereum-execution/03-transactions/README.md)
+  - [Atomic Transactions and Transaction Atomicity](03-ethereum-execution/03-transactions/01-atomic-transactions/README.md)
 - [04 · EVM Architecture](03-ethereum-execution/04-evm-architecture/README.md)
 - [05 · Bytecode and Opcodes: Reading the EVM's Instructions](03-ethereum-execution/05-bytecode-and-opcodes/README.md)
 
