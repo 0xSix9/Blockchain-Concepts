@@ -192,11 +192,3 @@ flowchart LR
 - [01 · Decentralized Storage: IPFS, Filecoin, and the Data Layer of Web3](09-decentralized-storage-and-off-chain-data/01-decentralized-storage/README.md)
 
 <!-- CONTENTS:END -->
-
-## Adding a concept
-
-1. Create a numbered folder inside the right section, for example `03-ethereum-execution/06-gas/`. To add a sub-concept, create the numbered folder inside an existing lesson folder instead.
-2. Add a `README.md` inside it that starts with the concept title as a heading, for example `# Gas and Gas Fees`.
-3. Commit and push to `main`.
-
-That is all. A GitHub Actions workflow rescans the folders and updates the concept map and contents above automatically, so never edit the regions between the `CONCEPT-MAP` and `CONTENTS` markers by hand.
