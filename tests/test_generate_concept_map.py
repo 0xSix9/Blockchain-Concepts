@@ -27,7 +27,7 @@ class ConceptMapTest(unittest.TestCase):
         self.root = Path(self.tmp.name)
         write(self.root / "README.md",
               "# Blockchain Concepts\n\nIntro.\n\n## Contents\n\nold\n")
-        write(self.root / "01-foundations/01-blockchain/README.md",
+        write(self.root / "https://github.com/0xSix9/Blockchain-Concepts/blob/main/01-foundations/01-blockchain/README.md",
               "## What is a Blockchain? (Basics) [v1]\n\nBody.\n")
         write(self.root / "01-foundations/02-nodes/README.md",
               "# Blockchain Nodes\n\nBody.\n")
@@ -68,7 +68,7 @@ class ConceptMapTest(unittest.TestCase):
         self.assertIn("01 · Foundations", diagram)
         self.assertIn("root -->", diagram)
         self.assertIn('click ', diagram)
-        self.assertIn('"01-foundations/01-blockchain/README.md"', diagram)
+        self.assertIn('"https://github.com/0xSix9/Blockchain-Concepts/blob/main/01-foundations/01-blockchain/README.md"', diagram)
         self.assertIn(
             '"03-execution/02-accounts/01-multisig/README.md"', diagram)
         # Parentheses/brackets in labels are entity-escaped for Mermaid.

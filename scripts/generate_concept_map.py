@@ -173,6 +173,25 @@ def scan(root: Path) -> list[Node]:
     return sections
 
 
+REPO_BLOB_URL = "https://github.com/0xSix9/Blockchain-Concepts/blob/main"
+
+
+def diagram_label(text: str) -> str:
+    """Shorten long lesson titles for the diagram only.
+
+    Drops subtitles after a colon or em dash and caps the length so nodes
+    stay compact; the Contents list keeps the full title.
+    """
+    label = text
+    for separator in (":", " — ", " – "):
+        if separator in label and len(label) > 34:
+            label = label.split(separator)[0].strip()
+            break
+    if len(label) > 42:
+        label = label[:41].rstrip() + "…"
+    return label
+
+
 def mermaid_label(text: str) -> str:
     entities = {
         '"': "#quot;", "[": "#91;", "]": "#93;", "(": "#40;", ")": "#41;",
@@ -195,10 +214,16 @@ def render_diagram(sections: list[Node]) -> str:
         label = node.title
         if css_class == "section" and node.number:
             label = f"{node.number} · {label}"
+        elif css_class == "lesson":
+            label = diagram_label(label)
         lines.append(f'    {node.node_id}["{mermaid_label(label)}"]:::{css_class}')
         edges.append(f"    {parent_id} --> {node.node_id}")
         if css_class == "lesson":
-            clicks.append(f'    click {node.node_id} "{node.readme_path}"')
+            # GitHub's Mermaid renderer ignores relative click links, so
+            # use the absolute blob URL for the lesson README.
+            clicks.append(
+                f'    click {node.node_id} "{REPO_BLOB_URL}/{node.readme_path}"'
+            )
         for child in node.children:
             walk(child, node.node_id, "lesson")
 
