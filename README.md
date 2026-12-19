@@ -4,12 +4,6 @@
 
 The numbered folders inside each section show a recommended learning order. Start at **01** within a section, then continue in ascending order. The nine top-level sections are also numbered to show the broader path.
 
-## Visual concept map
-
-This map is generated automatically from the numbered section folders and the `README.md` files inside each topic folder. Add a new concept using the repository's folder structure and push it to `main`; GitHub Actions will rebuild the map when Markdown files change.
-
-![Automatically generated Blockchain Concepts map](assets/concept-map.svg)
-
 ## Contents
 
 ### 01 · Blockchain foundations
